@@ -6,8 +6,10 @@
   <title>Bu Benden En Değerlime — Lilyum Buketi</title>
 
   <link rel="manifest" href="manifest.json">
-  <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
+  <link rel="icon" href="icon.jpeg">
+  <link rel="apple-touch-icon" href="icon.jpeg">
   <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="theme-color" content="#0b1118">
 
@@ -775,22 +777,3 @@
         el("path", { d: "M0 -3 C-3 -42, -3 -92, 3 -140", fill: "none", stroke: "rgba(218,248,214,0.46)", "stroke-width": "1.6", "stroke-linecap": "round" }, inner);
         el("path", { d: "M-6 -32 C-12 -64, -10 -94, -3 -120 M7 -34 C13 -66, 12 -96, 6 -122", fill: "none", stroke: "rgba(198,240,196,0.18)", "stroke-width": "0.9" }, inner);
       }
-
-      function buildLeaves() {
-        backLeavesLayer.innerHTML = "";
-        frontLeavesLayer.innerHTML = "";
-        const back = [
-          [252, 424, -58, 0.98, true, 0.68], [348, 424, 58, 0.98, true, 0.72],
-          [230, 380, -72, 0.9, true, 0.78], [370, 380, 72, 0.9, true, 0.8],
-          [266, 360, -34, 1.0, true, 0.75], [334, 360, 34, 1.0, true, 0.77],
-          [294, 346, -14, 0.92, true, 0.74], [308, 346, 14, 0.92, true, 0.76],
-          [194, 342, -82, 0.8, true, 0.88], [406, 342, 82, 0.8, true, 0.9]
-        ];
-        const front = [
-          [270, 472, -44, 0.86, false, 0.86], [330, 472, 46, 0.86, false, 0.89],
-          [252, 438, -66, 0.82, false, 0.94], [348, 438, 66, 0.82, false, 0.96],
-          [282, 428, -26, 0.76, false, 1.0], [318, 428, 26, 0.76, false, 1.02],
-          [204, 392, -56, 0.72, false, 1.06], [396, 392, 56, 0.72, false, 1.08],
-          [268, 534, -32, 0.58, false, 0.92], [332, 534, 32, 0.58, false, 0.94]
-        ];
-        back.forEach(a => addLeaf
